@@ -1,5 +1,5 @@
-# Zime AI — Verified B2B SaaS SQL Queue (2026-11-29T20:16:24.952207+00:00)
-- **Funnel:** `72` raw -> `46` unique -> **`25` Verified B2B ICPs** (`21` filtered)
+# Zime AI — Verified B2B SaaS SQL Queue (2026-11-29T21:42:24.494779+00:00)
+- **Funnel:** `70` raw -> `49` unique -> **`27` Verified B2B ICPs** (`22` filtered)
 
 ---
 
@@ -17,47 +17,47 @@
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Saviynt%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Saviynt scaling with 2 GTM roles (including Account Executive - Chicago). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 3. Monday.com [Tier 2: Growth Tech] — Score: `82/100`
-- **Thesis:** Monday.com is expanding its sales team across multiple territories, running MEDDPICC/Command Of The Message methodology, executing an upmarket/enterprise motion — where methodology adoption breaks between enablement content and live buyer conversations.
-- **Roles:** Regional VP of Sales, DACH and CEE regions, Enterprise New Business Account Executive
-- **Proof:** https://www.arbeitnow.com/jobs/companies/mondaycom/regional-vp-of-sales-dach-and-cee-regions-munich-227907
-- **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Monday.com%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
-> Saw Monday.com hiring for 2 GTM roles (including Regional VP of Sales, DACH and CEE regions) with MEDDPICC/Command Of The Message in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
-
-### 4. Agiloft [Tier 2: Growth Tech] — Score: `78/100`
+### 3. Agiloft [Tier 2: Growth Tech] — Score: `78/100`
 - **Thesis:** Agiloft is investing in specialized GTM talent, running MEDDPICC/Value Selling methodology, executing an enterprise/saas motion — where methodology adoption breaks between enablement content and live buyer conversations.
 - **Roles:** Enterprise Account Executive - Western US
 - **Proof:** https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Agiloft%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Saw Agiloft hiring for your open Enterprise Account Executive - Western US role with MEDDPICC/Value Selling in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 5. Apaleo [Tier 1: B2B SaaS] — Score: `77/100`
+### 4. Apaleo [Tier 1: B2B SaaS] — Score: `77/100`
 - **Thesis:** Apaleo is investing in specialized GTM talent, executing an outbound/b2b motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Business Development Representative – DACH (f/m/d)
 - **Proof:** https://jobicy.com/jobs/164053-business-development-representative-dach-f-m-d-4
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Apaleo%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Apaleo scaling with your open Business Development Representative – DACH (f/m/d) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 6. Coder Technologies [Tier 1: B2B SaaS] — Score: `73/100`
+### 5. Coder Technologies [Tier 1: B2B SaaS] — Score: `73/100`
 - **Thesis:** Coder Technologies is investing in specialized GTM talent, executing an enterprise/outbound motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Senior Account Executive (US West)
 - **Proof:** https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Coder+Technologies%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Coder Technologies scaling with your open Senior Account Executive (US West) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 7. Zimperium [Tier 2: Growth Tech] — Score: `71/100`
+### 6. Zimperium [Tier 2: Growth Tech] — Score: `71/100`
 - **Thesis:** Zimperium is investing in specialized GTM talent, running MEDDIC methodology, executing an enterprise motion — where methodology adoption breaks between enablement content and live buyer conversations.
 - **Roles:** Enterprise Account Executive - New York
 - **Proof:** https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-new-york-zimperium-1138166
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Zimperium%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Saw Zimperium hiring for your open Enterprise Account Executive - New York role with MEDDIC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 8. GitLab [Tier 2: Growth Tech] — Score: `71/100`
+### 7. GitLab [Tier 2: Growth Tech] — Score: `71/100`
 - **Thesis:** GitLab is expanding its sales team across multiple territories, executing an enterprise/outbound motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Business Development Representative, Business Development Representative, Australia
 - **Proof:** https://jobicy.com/jobs/151818-business-development-representative-10
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22GitLab%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed GitLab scaling with 2 GTM roles (including Business Development Representative). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
+
+### 8. Monday.com [Tier 1: B2B SaaS] — Score: `67/100`
+- **Thesis:** Monday.com is investing in specialized GTM talent, executing an enterprise/saas motion — where live call execution consistency drives win-rate variance across the team.
+- **Roles:** Enterprise New Business Account Executive
+- **Proof:** https://www.arbeitnow.co.uk/jobs/companies/mondaycom/enterprise-new-business-account-executive-london-92656
+- **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Monday.com%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
+> Noticed Monday.com scaling with your open Enterprise New Business Account Executive role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
 ### 9. Filigran [Tier 2: Growth Tech] — Score: `64/100`
 - **Thesis:** Filigran is investing in specialized GTM talent, executing an enterprise/outbound motion — where live call execution consistency drives win-rate variance across the team.
@@ -129,47 +129,47 @@
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Snowflake%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Snowflake scaling with your open Partner Sales Manager - EMEA Central (Eastern Europe) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 19. Camunda [Tier 2: Growth Tech] — Score: `55/100`
-- **Thesis:** Camunda is investing in specialized GTM talent, executing an enterprise/strategic accounts motion — where live call execution consistency drives win-rate variance across the team.
-- **Roles:** Enterprise Account Executive III - UAE
-- **Proof:** https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-uae-403434
-- **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Camunda%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
-> Noticed Camunda scaling with your open Enterprise Account Executive III - UAE role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
-
-### 20. AetherGrid [Tier 2: Growth Tech] — Score: `53/100`
+### 19. AetherGrid [Tier 2: Growth Tech] — Score: `53/100`
 - **Thesis:** AetherGrid is investing in specialized GTM talent, executing an enterprise/b2b motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Enterprise Sales
 - **Proof:** https://www.aethergrid.co.ke
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22AetherGrid%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed AetherGrid scaling with your open Enterprise Sales role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 21. VictoriaMetrics [Tier 2: Growth Tech] — Score: `53/100`
+### 20. VictoriaMetrics [Tier 2: Growth Tech] — Score: `53/100`
 - **Thesis:** VictoriaMetrics is investing in specialized GTM talent, executing an enterprise/b2b motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Account Executive
 - **Proof:** https://careers.victoriametrics.com/
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22VictoriaMetrics%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed VictoriaMetrics scaling with your open Account Executive role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 22. Gerresheimer [Tier 2: Growth Tech] — Score: `52/100`
+### 21. Gerresheimer [Tier 2: Growth Tech] — Score: `52/100`
 - **Thesis:** Gerresheimer is investing in specialized GTM talent — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Commercial Business Development Manager - Syringes
 - **Proof:** https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Gerresheimer%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Gerresheimer scaling with your open Commercial Business Development Manager - Syringes role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 23. Palmstreet [Tier 2: Growth Tech] — Score: `52/100`
+### 22. Palmstreet [Tier 2: Growth Tech] — Score: `52/100`
 - **Thesis:** Palmstreet is investing in specialized GTM talent — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Business Development Representative, Mexico
 - **Proof:** https://jobicy.com/jobs/156617-business-development-representative-mexico-2
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Palmstreet%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Palmstreet scaling with your open Business Development Representative, Mexico role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
-### 24. Harvey [Tier 2: Growth Tech] — Score: `51/100`
+### 23. Harvey [Tier 2: Growth Tech] — Score: `51/100`
 - **Thesis:** Harvey is investing in specialized GTM talent, executing an enterprise motion — where live call execution consistency drives win-rate variance across the team.
 - **Roles:** Account Executive, Enterprise, Asset Management
 - **Proof:** https://www.arbeitnow.co.uk/jobs/companies/harvey/account-executive-enterprise-asset-management-london-481851
 - **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22Harvey%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
 > Noticed Harvey scaling with your open Account Executive, Enterprise, Asset Management role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
+
+### 24. H.E.A.T. Energie-Software [Tier 2: Growth Tech] — Score: `49/100`
+- **Thesis:** H.E.A.T. Energie-Software is investing in specialized GTM talent, executing an outbound/b2b motion — where live call execution consistency drives win-rate variance across the team.
+- **Roles:** Business Development Manager (m/f/d) for the renewable energy industry
+- **Proof:** https://www.arbeitnow.com/jobs/companies/heat-energie-software-gmbh/business-development-manager-for-the-renewable-energy-industry-berlin-45043
+- **CRO/VP X-Ray:** https://www.google.com/search?q=site%3Alinkedin.com+%22H.E.A.T.+Energie-Software%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29
+> Noticed H.E.A.T. Energie-Software scaling with your open Business Development Manager (m/f/d) for the renewable energy industry role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?
 
 ### 25. Linkedin [Tier 2: Growth Tech] — Score: `49/100`
 - **Thesis:** Linkedin is investing in specialized GTM talent, executing an b2b motion — where live call execution consistency drives win-rate variance across the team.
