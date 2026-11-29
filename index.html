@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zime AI — Signal-to-SQL Engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{obsidian:'#090D16',surface:'#111827',ember:'#F97316'},fontFamily:{sans:['Inter','system-ui','sans-serif'],mono:['JetBrains Mono','monospace']}}}}
+</script>
+<style>
+body{background:#090D16;font-family:'Inter',system-ui,sans-serif;color:#f1f5f9}
+.tabnum{font-variant-numeric:tabular-nums;font-family:'JetBrains Mono',monospace}
+.mono{font-family:'JetBrains Mono',monospace}
+.card-surface{background:#111827;border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.4}}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#10B981;animation:pulse-dot 2s ease-in-out infinite}
+.toast{position:fixed;bottom:24px;right:24px;padding:12px 20px;background:#10B981;color:#fff;border-radius:8px;font-weight:600;transform:translateY(80px);opacity:0;transition:all .3s ease;z-index:100}
+.toast.show{transform:translateY(0);opacity:1}
+.toast.error{background:#EF4444}
+.view-panel{opacity:0;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease;display:none}
+.view-panel.active{display:block;opacity:1;transform:translateY(0)}
+.glass-bar{background:rgba(9,13,22,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.tier-pill{transition:background .15s ease,color .15s ease;cursor:pointer}
+input[type=range]{accent-color:#F97316}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#1e293b!important}
+  .glass-bar,.toast,#view-pipeline,#view-audit,#topbar-nav,#topbar-controls,.no-print,#offline-banner{display:none!important}
+  #view-simulator{display:block!important;opacity:1!important;transform:none!important}
+  #view-simulator *{color:#1e293b!important;border-color:#e2e8f0!important}
+  .card-surface{background:#f8fafc!important;border:1px solid #e2e8f0!important;box-shadow:none!important}
+  #print-header{display:block!important}
+  #sim-inputs{display:none!important}
+  canvas{max-height:280px}
+}
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- Print-only header -->
+<div id="print-header" style="display:none" class="text-center py-6 border-b-2 border-gray-300 mb-6">
+  <h1 class="text-2xl font-bold text-gray-900">Zime AI — Execution Gap Analysis</h1>
+  <p id="print-strategy" class="text-gray-500 mt-1 text-sm">Confidential Executive Brief</p>
+  <p class="text-gray-400 mt-0.5 text-xs mono" id="print-ts"></p>
+</div>
+
+<!-- Sticky Topbar -->
+<header class="glass-bar sticky top-0 z-50 px-4 py-3">
+  <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3 min-w-0">
+      <span class="font-bold text-lg tracking-tight whitespace-nowrap">ZIME.AI</span>
+      <span class="text-slate-500 text-sm hidden sm:inline">// SIGNAL-TO-SQL ENGINE</span>
+      <span class="live-dot flex-shrink-0"></span>
+      <span id="ts-display" class="mono text-xs text-slate-400 hidden md:inline"></span>
+    </div>
+    <nav id="topbar-nav" class="flex gap-1 order-3 sm:order-2 w-full sm:w-auto justify-center">
+      <button onclick="switchView('pipeline')" data-view="pipeline" class="nav-pill px-4 py-1.5 rounded-full text-sm font-medium transition-colors bg-ember text-white">Live ICP Pipeline</button>
+      <button onclick="switchView('simulator')" data-view="simulator" class="nav-pill px-4 py-1.5 rounded-full text-sm font-medium transition-colors text-slate-400 hover:text-white">Gap Simulator</button>
+      <button onclick="switchView('audit')" data-view="audit" class="nav-pill px-4 py-1.5 rounded-full text-sm font-medium transition-colors text-slate-400 hover:text-white">Rejection Audit</button>
+    </nav>
+    <div id="topbar-controls" class="flex items-center gap-2 order-2 sm:order-3">
+      <input type="file" id="file-input" accept=".json" class="hidden">
+      <button onclick="document.getElementById('file-input').click()" class="px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-600 text-slate-300 hover:border-ember hover:text-ember transition-colors">Load JSON</button>
+      <button onclick="exportCSV()" class="px-3 py-1.5 rounded-lg text-sm font-medium bg-ember text-white hover:bg-orange-600 transition-colors">Export CSV</button>
+    </div>
+  </div>
+</header>
+
+<!-- Offline / Error Banners -->
+<div id="offline-banner" class="hidden max-w-7xl mx-auto mt-4 px-4">
+  <div class="card-surface rounded-xl p-4 flex items-center gap-3 border-l-4 border-ember">
+    <span class="text-ember text-xl">⚠</span>
+    <div>
+      <p class="text-sm font-medium">Running locally? Browser blocked automatic data loading.</p>
+      <p class="text-xs text-slate-400 mt-0.5">Click <strong class="text-ember">Load JSON</strong> above and select <code class="mono text-xs">live_signals.json</code> to get started.</p>
+    </div>
+  </div>
+</div>
+<div id="schema-error" class="hidden max-w-7xl mx-auto mt-4 px-4">
+  <div class="card-surface rounded-xl p-4 flex items-center gap-3 border-l-4 border-red-500">
+    <span class="text-red-400 text-xl">✕</span>
+    <div>
+      <p class="text-sm font-medium text-red-300">Invalid JSON schema</p>
+      <p id="schema-error-msg" class="text-xs text-slate-400 mt-0.5"></p>
+    </div>
+  </div>
+</div>
+
+<main class="max-w-7xl mx-auto px-4 py-6">
+
+  <!-- VIEW 1: Pipeline -->
+  <div id="view-pipeline" class="view-panel active">
+    <div id="telemetry" class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6"></div>
+    <div class="card-surface rounded-xl p-4 mb-6 flex flex-wrap items-center gap-4">
+      <input id="f-search" type="text" placeholder="Search company, role, thesis…" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 text-sm flex-1 min-w-[180px] focus:border-ember focus:outline-none text-slate-200 placeholder-slate-500">
+      <div class="flex gap-1" id="tier-pills">
+        <button onclick="setTier('all')" data-tier="all" class="tier-pill px-3 py-1 rounded-full text-xs font-medium bg-ember text-white">All Verified</button>
+        <button onclick="setTier('Tier 1: B2B SaaS')" data-tier="Tier 1: B2B SaaS" class="tier-pill px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-400">Tier 1: B2B SaaS</button>
+        <button onclick="setTier('Tier 2: Growth Tech')" data-tier="Tier 2: Growth Tech" class="tier-pill px-3 py-1 rounded-full text-xs font-medium bg-slate-800 text-slate-400">Tier 2: Growth Tech</button>
+      </div>
+      <div class="flex items-center gap-2">
+        <label class="text-xs text-slate-400 whitespace-nowrap">Min Score</label>
+        <input id="f-score" type="range" min="0" max="100" value="0" class="w-24">
+        <span id="f-score-val" class="tabnum text-xs text-ember w-8">0</span>
+      </div>
+      <select id="f-sort" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-300 focus:border-ember focus:outline-none">
+        <option value="score_desc">Highest Execution Gap Score</option>
+        <option value="roles_desc">Most Open GTM Roles</option>
+        <option value="alpha_asc">Company Name A–Z</option>
+      </select>
+    </div>
+    <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
+  </div>
+
+  <!-- VIEW 2: Simulator -->
+  <div id="view-simulator" class="view-panel">
+    <h2 class="text-xl font-bold mb-1 no-print">Execution Gap Simulator</h2>
+    <p class="text-sm text-slate-400 mb-6 no-print">Interactive CRO ROI diagnostic — adjust inputs to model Zime's impact on your GTM team.</p>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- Left: Inputs -->
+      <div id="sim-inputs" class="card-surface rounded-xl p-6 space-y-5">
+        <h3 class="font-semibold text-sm text-slate-300 uppercase tracking-wider mb-2">Team Parameters</h3>
+        <div>
+          <label class="text-xs text-slate-400 block mb-1">Quota-Carrying AEs</label>
+          <div class="flex items-center gap-3"><input id="sim-aes" type="range" min="5" max="200" value="25" class="flex-1" oninput="document.getElementById('sim-aes-num').value=this.value;syncSim()"><input id="sim-aes-num" type="number" min="5" max="200" value="25" class="bg-obsidian border border-slate-700 rounded px-2 py-1 w-16 tabnum text-sm text-center" oninput="document.getElementById('sim-aes').value=this.value;syncSim()"></div>
+        </div>
+        <div>
+          <label class="text-xs text-slate-400 block mb-1">Avg Annual Quota per AE ($)</label>
+          <input id="sim-quota" type="number" value="800000" step="50000" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 w-full tabnum text-sm" oninput="syncSim()">
+        </div>
+        <div>
+          <label class="text-xs text-slate-400 block mb-1">Current % Reps Hitting Quota: <span id="sim-att-val" class="tabnum text-ember">48%</span></label>
+          <input id="sim-att" type="range" min="10" max="90" value="48" class="w-full" oninput="document.getElementById('sim-att-val').textContent=this.value+'%';syncSim()">
+        </div>
+        <div>
+          <label class="text-xs text-slate-400 block mb-1">New Hires Onboarding This Year</label>
+          <input id="sim-hires" type="number" value="8" min="0" max="50" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 w-full tabnum text-sm" oninput="syncSim()">
+        </div>
+        <div>
+          <label class="text-xs text-slate-400 block mb-1">Active Strategy Shift</label>
+          <select id="sim-strat" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 w-full text-sm text-slate-300" onchange="applyStrategy();syncSim()">
+            <option value="meddpicc">MEDDPICC Rollout</option>
+            <option value="upmarket">Upmarket Enterprise Push</option>
+            <option value="newproduct">New Product Launch</option>
+            <option value="scaling">Rapid AE Scaling</option>
+          </select>
+        </div>
+        <details class="border border-slate-700 rounded-lg p-3">
+          <summary class="text-xs font-medium text-slate-400 cursor-pointer">Model Assumptions</summary>
+          <div class="mt-3 space-y-3">
+            <div>
+              <label class="text-xs text-slate-400 block mb-1">Target Attainment Lift (%): <span id="sim-lift-val" class="tabnum text-ember">15%</span></label>
+              <input id="sim-lift" type="range" min="5" max="40" value="15" class="w-full" oninput="document.getElementById('sim-lift-val').textContent=this.value+'%';syncSim()">
+            </div>
+            <div>
+              <label class="text-xs text-slate-400 block mb-1">Ramp Time Reduction (%): <span id="sim-ramp-val" class="tabnum text-ember">30%</span></label>
+              <input id="sim-ramp" type="range" min="10" max="60" value="30" class="w-full" oninput="document.getElementById('sim-ramp-val').textContent=this.value+'%';syncSim()">
+            </div>
+          </div>
+        </details>
+      </div>
+      <!-- Right: Output -->
+      <div class="space-y-5">
+        <div id="sim-strategy-label" class="text-xs text-slate-500 uppercase tracking-wider font-medium">Strategy: MEDDPICC Rollout</div>
+        <div id="sim-kpis" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+        <div class="card-surface rounded-xl p-5"><canvas id="sim-chart" height="260"></canvas></div>
+        <button onclick="window.print()" class="no-print w-full py-2.5 rounded-lg border border-slate-600 text-sm font-medium text-slate-300 hover:border-ember hover:text-ember transition-colors">🖨 Print / Save 1-Page Executive Brief</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 3: Audit -->
+  <div id="view-audit" class="view-panel">
+    <h2 class="text-xl font-bold mb-1">Funnel &amp; Rejection Audit Log</h2>
+    <p class="text-sm text-slate-400 mb-4">Transparent log of every company disqualified by the B2B ICP Agent — proving anti-slop precision and human-grade data hygiene.</p>
+    <div id="audit-stats" class="text-sm text-slate-400 mb-4"></div>
+    <input id="audit-search" type="text" placeholder="Search rejected companies…" class="bg-obsidian border border-slate-700 rounded-lg px-3 py-2 text-sm w-full max-w-md mb-4 focus:border-ember focus:outline-none text-slate-200 placeholder-slate-500" oninput="renderAudit()">
+    <div class="card-surface rounded-xl overflow-hidden">
+      <table class="w-full text-sm">
+        <thead><tr class="border-b border-slate-700 text-left"><th class="px-4 py-3 text-xs text-slate-400 font-medium w-12">#</th><th class="px-4 py-3 text-xs text-slate-400 font-medium">Company</th><th class="px-4 py-3 text-xs text-slate-400 font-medium">Rejection Reason</th></tr></thead>
+        <tbody id="audit-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+</main>
+
+<div id="toast" class="toast">Copied ✓</div>
+
+<script>
+/* ═══════════════════════════════════════════════════════
+   SECURITY HELPERS
+   ═══════════════════════════════════════════════════════ */
+
+/** XSS-safe text escaping */
+function escapeHTML(str) {
+  const d = document.createElement('div');
+  d.appendChild(document.createTextNode(String(str ?? '')));
+  return d.innerHTML;
+}
+
+/** Block javascript:, data:, vbscript: URIs — only allow http(s) */
+function safeUrl(url) {
+  try {
+    const u = new URL(String(url || ''));
+    return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
+  } catch { return '#'; }
+}
+
+/** Mirror engine.py's sanitize_csv() for export */
+function sanitizeCsvCell(val) {
+  const raw = String(val ?? '');
+  const dangerChars = ['=', '+', '-', '@', '\t', '\r'];
+  const first = raw.replace(/^ +/, '')[0];
+  if (first && dangerChars.includes(first)) return "'" + raw.trim();
+  return raw.trim();
+}
+
+/* ═══════════════════════════════════════════════════════
+   STATE MANAGEMENT (with localStorage persistence)
+   ═══════════════════════════════════════════════════════ */
+
+const LS_KEY = 'zime_dashboard_state';
+const STRATEGY_DEFAULTS = {
+  meddpicc:   { lift: 15, ramp: 30, label: 'MEDDPICC Rollout' },
+  upmarket:   { lift: 20, ramp: 20, label: 'Upmarket Enterprise Push' },
+  newproduct: { lift: 12, ramp: 35, label: 'New Product Launch' },
+  scaling:    { lift: 10, ramp: 40, label: 'Rapid AE Scaling' },
+};
+
+let STATE = { data: null, view: 'pipeline', search: '', tier: 'all', minScore: 0, sort: 'score_desc' };
+let simChart = null;
+
+function saveState() {
+  try {
+    const persist = { view: STATE.view, tier: STATE.tier, minScore: STATE.minScore, sort: STATE.sort,
+      sim: { aes: gv('sim-aes'), quota: gv('sim-quota'), att: gv('sim-att'), hires: gv('sim-hires'),
+             strat: document.getElementById('sim-strat').value, lift: gv('sim-lift'), ramp: gv('sim-ramp') }};
+    localStorage.setItem(LS_KEY, JSON.stringify(persist));
+    // Sync simulator params to URL query params for shareable links
+    _syncSimToUrl(persist.sim);
+  } catch {}
+}
+
+function _syncSimToUrl(sim) {
+  try {
+    if (window.location.protocol === 'file:') return; // skip on file:// (no pushState)
+    const p = new URLSearchParams();
+    if (sim.aes) p.set('aes', sim.aes);
+    if (sim.quota) p.set('quota', sim.quota);
+    if (sim.att) p.set('att', sim.att);
+    if (sim.hires) p.set('hires', sim.hires);
+    if (sim.strat) p.set('strat', sim.strat);
+    if (sim.lift) p.set('lift', sim.lift);
+    if (sim.ramp) p.set('ramp', sim.ramp);
+    const qs = p.toString();
+    const url = qs ? window.location.pathname + '?' + qs : window.location.pathname;
+    history.replaceState(null, '', url);
+  } catch {}
+}
+
+function _restoreFromUrlParams() {
+  try {
+    const p = new URLSearchParams(window.location.search);
+    if (!p.has('aes') && !p.has('strat')) return false; // no sim params in URL
+    const fields = { aes: 'sim-aes', quota: 'sim-quota', att: 'sim-att', hires: 'sim-hires', lift: 'sim-lift', ramp: 'sim-ramp' };
+    for (const [key, id] of Object.entries(fields)) {
+      if (p.has(key)) { sv(id, +p.get(key)); }
+    }
+    if (p.has('aes')) sv('sim-aes-num', +p.get('aes'));
+    if (p.has('att')) document.getElementById('sim-att-val').textContent = p.get('att') + '%';
+    if (p.has('lift')) document.getElementById('sim-lift-val').textContent = p.get('lift') + '%';
+    if (p.has('ramp')) document.getElementById('sim-ramp-val').textContent = p.get('ramp') + '%';
+    if (p.has('strat')) document.getElementById('sim-strat').value = p.get('strat');
+    switchView('simulator', true);
+    return true;
+  } catch { return false; }
+}
+
+function restoreState() {
+  // URL query params take priority (shareable simulator links)
+  if (_restoreFromUrlParams()) return;
+  try {
+    const s = JSON.parse(localStorage.getItem(LS_KEY));
+    if (!s) return;
+    if (s.tier) { STATE.tier = s.tier; setTier(s.tier, true); }
+    if (typeof s.minScore === 'number') { STATE.minScore = s.minScore; sv('f-score', s.minScore); document.getElementById('f-score-val').textContent = s.minScore; }
+    if (s.sort) { STATE.sort = s.sort; document.getElementById('f-sort').value = s.sort; }
+    if (s.sim) {
+      if (s.sim.aes) { sv('sim-aes', s.sim.aes); sv('sim-aes-num', s.sim.aes); }
+      if (s.sim.quota) sv('sim-quota', s.sim.quota);
+      if (s.sim.att) { sv('sim-att', s.sim.att); document.getElementById('sim-att-val').textContent = s.sim.att + '%'; }
+      if (s.sim.hires) sv('sim-hires', s.sim.hires);
+      if (s.sim.strat) document.getElementById('sim-strat').value = s.sim.strat;
+      if (s.sim.lift) { sv('sim-lift', s.sim.lift); document.getElementById('sim-lift-val').textContent = s.sim.lift + '%'; }
+      if (s.sim.ramp) { sv('sim-ramp', s.sim.ramp); document.getElementById('sim-ramp-val').textContent = s.sim.ramp + '%'; }
+    }
+    if (s.view) switchView(s.view, true);
+  } catch {}
+}
+
+function gv(id) { return +(document.getElementById(id)?.value || 0); }
+function sv(id, v) { const el = document.getElementById(id); if (el) el.value = v; }
+
+/* ═══════════════════════════════════════════════════════
+   SCHEMA VALIDATION
+   ═══════════════════════════════════════════════════════ */
+
+function validateSchema(json) {
+  if (!json || typeof json !== 'object') return 'Root must be a JSON object';
+  if (!json.funnel_stats || typeof json.funnel_stats !== 'object') return 'Missing funnel_stats object';
+  if (typeof json.funnel_stats.raw_postings !== 'number') return 'funnel_stats.raw_postings must be a number';
+  if (typeof json.funnel_stats.unique_companies !== 'number') return 'funnel_stats.unique_companies must be a number';
+  if (typeof json.funnel_stats.qualified_b2b_icp !== 'number') return 'funnel_stats.qualified_b2b_icp must be a number';
+  if (typeof json.funnel_stats.disqualified_noise !== 'number') return 'funnel_stats.disqualified_noise must be a number';
+  if (!Array.isArray(json.accounts)) return 'accounts must be an array';
+  if (!Array.isArray(json.rejected_audit_log)) return 'rejected_audit_log must be an array';
+  return null;
+}
+
+/* ═══════════════════════════════════════════════════════
+   FORMAT HELPERS
+   ═══════════════════════════════════════════════════════ */
+
+function fmtMoney(n) {
+  if (Math.abs(n) >= 1e6) return '$' + (n / 1e6).toFixed(1) + 'M';
+  if (Math.abs(n) >= 1e3) return '$' + (n / 1e3).toFixed(0) + 'K';
+  return '$' + n.toFixed(0);
+}
+function fmtNum(n) { return Number(n).toLocaleString('en-US'); }
+function scoreColor(s) { return s >= 70 ? 'text-emerald-400' : s >= 50 ? 'text-yellow-400' : 'text-orange-400'; }
+function scoreBg(s) { return s >= 70 ? 'bg-emerald-500/10 border-emerald-500/30' : s >= 50 ? 'bg-yellow-500/10 border-yellow-500/30' : 'bg-orange-500/10 border-orange-500/30'; }
+
+/* ═══════════════════════════════════════════════════════
+   VIEW SWITCHING
+   ═══════════════════════════════════════════════════════ */
+
+function switchView(v, skipSave) {
+  STATE.view = v;
+  document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('view-' + v).classList.add('active');
+  document.querySelectorAll('.nav-pill').forEach(b => {
+    b.className = 'nav-pill px-4 py-1.5 rounded-full text-sm font-medium transition-colors ' +
+      (b.dataset.view === v ? 'bg-ember text-white' : 'text-slate-400 hover:text-white');
+  });
+  if (v === 'simulator') syncSim();
+  if (!skipSave) saveState();
+}
+
+function setTier(t, skipSave) {
+  STATE.tier = t;
+  document.querySelectorAll('#tier-pills .tier-pill').forEach(b => {
+    b.className = 'tier-pill px-3 py-1 rounded-full text-xs font-medium ' +
+      (b.dataset.tier === t ? 'bg-ember text-white' : 'bg-slate-800 text-slate-400');
+  });
+  renderPipeline();
+  if (!skipSave) saveState();
+}
+
+/* ═══════════════════════════════════════════════════════
+   TOAST
+   ═══════════════════════════════════════════════════════ */
+
+function showToast(msg, isError) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.className = 'toast show' + (isError ? ' error' : '');
+  setTimeout(() => t.className = 'toast', 2500);
+}
+
+/* ═══════════════════════════════════════════════════════
+   DATA LOADING
+   ═══════════════════════════════════════════════════════ */
+
+function loadData(json) {
+  let parsed;
+  try { parsed = typeof json === 'string' ? JSON.parse(json) : json; } catch (e) { showToast('Invalid JSON: ' + e.message, true); return; }
+
+  const err = validateSchema(parsed);
+  if (err) {
+    document.getElementById('schema-error').classList.remove('hidden');
+    document.getElementById('schema-error-msg').textContent = err;
+    showToast('Schema validation failed', true);
+    return;
+  }
+
+  STATE.data = parsed;
+  document.getElementById('offline-banner').classList.add('hidden');
+  document.getElementById('schema-error').classList.add('hidden');
+  document.getElementById('ts-display').textContent = parsed.generated_at_utc || '';
+  restoreState();
+  renderAll();
+}
+
+// Auto-fetch (works over HTTP/GitHub Pages; gracefully fails on file://)
+fetch('./live_signals.json').then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(loadData)
+  .catch(() => { document.getElementById('offline-banner').classList.remove('hidden'); });
+
+// FileReader fallback for file:// + manual load
+document.getElementById('file-input').addEventListener('change', function (e) {
+  const f = e.target.files[0]; if (!f) return;
+  const reader = new FileReader();
+  reader.onload = ev => loadData(ev.target.result);
+  reader.readAsText(f);
+  this.value = ''; // allow re-selecting the same file
+});
+
+// Filter/sort event listeners
+document.getElementById('f-search').addEventListener('input', function () { STATE.search = this.value.toLowerCase(); renderPipeline(); });
+document.getElementById('f-score').addEventListener('input', function () { STATE.minScore = +this.value; document.getElementById('f-score-val').textContent = this.value; renderPipeline(); saveState(); });
+document.getElementById('f-sort').addEventListener('change', function () { STATE.sort = this.value; renderPipeline(); saveState(); });
+
+/* ═══════════════════════════════════════════════════════
+   RENDER ALL
+   ═══════════════════════════════════════════════════════ */
+
+function renderAll() { if (!STATE.data) return; renderTelemetry(); renderPipeline(); renderAudit(); syncSim(); }
+
+/* ═══════════════════════════════════════════════════════
+   VIEW 1: TELEMETRY + PIPELINE CARDS
+   ═══════════════════════════════════════════════════════ */
+
+function renderTelemetry() {
+  const s = STATE.data.funnel_stats;
+  const q = s.qualified_b2b_icp, d = s.disqualified_noise, pct = q + d > 0 ? Math.round(q / (q + d) * 100) : 0;
+  document.getElementById('telemetry').innerHTML = [
+    metricCard('Raw Postings Ingested', fmtNum(s.raw_postings), '', 'text-white'),
+    metricCard('Unique Companies Evaluated', fmtNum(s.unique_companies), '', 'text-white'),
+    metricCard('Verified B2B SaaS ICPs', fmtNum(q), '', 'text-emerald-400'),
+    metricCard('Noise Disqualified', fmtNum(d), pct + '% ICP precision', 'text-slate-300'),
+  ].join('');
+}
+
+function metricCard(label, value, sub, color) {
+  return `<div class="card-surface rounded-xl p-5"><p class="text-xs text-slate-400 mb-1">${escapeHTML(label)}</p><p class="text-2xl font-bold tabnum ${color}">${escapeHTML(value)}</p>${sub ? `<p class="text-xs text-slate-500 mt-1 tabnum">${escapeHTML(sub)}</p>` : ''}</div>`;
+}
+
+function getFilteredAccounts() {
+  if (!STATE.data) return [];
+  let accts = [...STATE.data.accounts];
+  if (STATE.tier !== 'all') accts = accts.filter(a => a.icp_tier === STATE.tier);
+  if (STATE.search) accts = accts.filter(a => (a.company + ' ' + a.primary_roles.join(' ') + ' ' + (a.icp_thesis || '')).toLowerCase().includes(STATE.search));
+  accts = accts.filter(a => a.execution_gap_score >= STATE.minScore);
+  if (STATE.sort === 'score_desc') accts.sort((a, b) => b.execution_gap_score - a.execution_gap_score);
+  else if (STATE.sort === 'roles_desc') accts.sort((a, b) => b.total_open_gtm_roles - a.total_open_gtm_roles);
+  else if (STATE.sort === 'alpha_asc') accts.sort((a, b) => a.company.localeCompare(b.company));
+  return accts;
+}
+
+function renderPipeline() {
+  const accts = getFilteredAccounts();
+  document.getElementById('cards-grid').innerHTML = accts.length
+    ? accts.map(accountCard).join('')
+    : '<p class="text-slate-500 col-span-full text-center py-12">No accounts match current filters.</p>';
+}
+
+function accountCard(a) {
+  const tierBg = (a.icp_tier || '').includes('Tier 1') ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30' : 'bg-blue-500/15 text-blue-400 border border-blue-500/30';
+  const srcBadges = (a.sources || []).map(s => `<span class="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-700/60 text-slate-400">${escapeHTML(s)}</span>`).join('');
+  const rolePills = (a.primary_roles || []).map(r => `<span class="px-2 py-0.5 rounded-full text-[11px] bg-slate-700/50 text-slate-300">${escapeHTML(r)}</span>`).join('');
+  const methPills = (a.methodology_signals || []).map(m => `<span class="px-2 py-0.5 rounded-full text-[11px] bg-ember/20 text-ember font-medium">${escapeHTML(m)}</span>`).join('');
+  const motionPills = (a.motion_signals || []).map(m => `<span class="px-2 py-0.5 rounded-full text-[11px] bg-blue-500/15 text-blue-400">${escapeHTML(m)}</span>`).join('');
+  const eid = 'outreach-' + Math.random().toString(36).slice(2, 9);
+  const evidenceHref = safeUrl(a.evidence_url);
+  const xrayHref = safeUrl(a.decision_maker_xray_url);
+
+  return `<div class="card-surface rounded-xl p-5 flex flex-col gap-3">
+    <div class="flex items-start justify-between gap-2 flex-wrap">
+      <div class="flex items-center gap-2 flex-wrap"><h3 class="font-bold text-base">${escapeHTML(a.company)}</h3><span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${tierBg}">${escapeHTML(a.icp_tier)}</span>${srcBadges}</div>
+      <span class="tabnum text-sm font-bold ${scoreColor(a.execution_gap_score)} px-2 py-0.5 rounded border ${scoreBg(a.execution_gap_score)}">${a.execution_gap_score}/100</span>
+    </div>
+    ${a.icp_thesis ? `<div class="border-l-[3px] border-ember pl-3 py-1 bg-ember/5 rounded-r-lg"><p class="text-xs text-slate-300 italic">${escapeHTML(a.icp_thesis)}</p></div>` : ''}
+    <div class="flex flex-wrap gap-1">${rolePills}${methPills}${motionPills}</div>
+    <div class="bg-obsidian rounded-lg p-3 text-xs text-slate-300 leading-relaxed">
+      <p id="${eid}">${escapeHTML(a.outreach_draft)}</p>
+      <div class="flex items-center justify-between mt-2">
+        <span class="tabnum text-[10px] text-slate-500">${a.outreach_word_count} words</span>
+        <button onclick="copyOutreach('${eid}')" class="text-[11px] font-medium text-ember hover:text-orange-400 transition-colors">Copy Outreach</button>
+      </div>
+    </div>
+    <div class="flex gap-3 mt-auto pt-1">
+      <a href="${evidenceHref}" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-400 hover:text-ember transition-colors">View Live Job Proof ↗</a>
+      <a href="${xrayHref}" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-400 hover:text-ember transition-colors">Find CRO / VP Sales on LinkedIn ↗</a>
+    </div>
+  </div>`;
+}
+
+function copyOutreach(id) {
+  const txt = document.getElementById(id)?.textContent || '';
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => showToast('Copied ✓')).catch(() => fallbackCopy(txt));
+  } else { fallbackCopy(txt); }
+}
+function fallbackCopy(txt) {
+  const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); showToast('Copied ✓');
+}
+
+/* ═══════════════════════════════════════════════════════
+   EXPORT CSV (with OWASP formula injection defense)
+   ═══════════════════════════════════════════════════════ */
+
+function exportCSV() {
+  const accts = getFilteredAccounts();
+  if (!accts.length) { showToast('No accounts to export', true); return; }
+  const hdr = ['Company', 'ICP Tier', 'Score', 'Open GTM Roles', 'Primary Roles', 'Methodology Signals', 'Evidence URL', 'Decision Maker URL', 'Outreach Draft'];
+  const rows = accts.map(a => [
+    sanitizeCsvCell(a.company), sanitizeCsvCell(a.icp_tier), a.execution_gap_score, a.total_open_gtm_roles,
+    sanitizeCsvCell((a.primary_roles || []).join(' | ')), sanitizeCsvCell((a.methodology_signals || []).join(', ')),
+    sanitizeCsvCell(a.evidence_url), sanitizeCsvCell(a.decision_maker_xray_url), sanitizeCsvCell(a.outreach_draft)
+  ].map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','));
+  const csv = '\uFEFF' + [hdr.join(','), ...rows].join('\n'); // BOM for Excel UTF-8
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'zime_pipeline_export.csv'; a.click(); URL.revokeObjectURL(a.href);
+  showToast(`Exported ${accts.length} accounts`);
+}
+
+/* ═══════════════════════════════════════════════════════
+   VIEW 2: SIMULATOR (Dual-Axis Chart + Strategy Modeling)
+   ═══════════════════════════════════════════════════════ */
+
+function applyStrategy() {
+  const strat = document.getElementById('sim-strat').value;
+  const cfg = STRATEGY_DEFAULTS[strat] || STRATEGY_DEFAULTS.meddpicc;
+  sv('sim-lift', cfg.lift); document.getElementById('sim-lift-val').textContent = cfg.lift + '%';
+  sv('sim-ramp', cfg.ramp); document.getElementById('sim-ramp-val').textContent = cfg.ramp + '%';
+}
+
+function syncSim() {
+  const aes = gv('sim-aes');
+  document.getElementById('sim-aes-num').value = aes;
+  const quota = gv('sim-quota') || 800000;
+  const att = gv('sim-att') || 48;
+  const hires = gv('sim-hires');
+  const lift = gv('sim-lift') || 15;
+  const rampRed = gv('sim-ramp') || 30;
+  const strat = document.getElementById('sim-strat').value;
+  const stratLabel = (STRATEGY_DEFAULTS[strat] || STRATEGY_DEFAULTS.meddpicc).label;
+
+  // Strategy label
+  document.getElementById('sim-strategy-label').textContent = 'Strategy: ' + stratLabel;
+  document.getElementById('print-strategy').textContent = 'Strategy: ' + stratLabel + ' — Confidential Executive Brief';
+  if (STATE.data) document.getElementById('print-ts').textContent = 'Generated: ' + (STATE.data.generated_at_utc || '');
+
+  // Calculations
+  const totalCapacity = aes * quota;
+  const currentRevenue = totalCapacity * (att / 100);
+  const leakage = totalCapacity - currentRevenue;
+  const totalRampDrag = hires * quota * 0.5;
+  const rampSavings = totalRampDrag * (rampRed / 100);
+  const recoveredRevenue = leakage * (lift / 100) + rampSavings;
+
+  // KPI Cards
+  document.getElementById('sim-kpis').innerHTML = [
+    `<div class="card-surface rounded-xl p-5"><p class="text-xs text-slate-400 mb-1">Annual Pipeline Leakage</p><p class="text-xl font-bold tabnum text-red-400">${fmtMoney(leakage)}</p><p class="text-[10px] text-slate-500 mt-1 tabnum">${fmtMoney(totalCapacity)} capacity × ${100 - att}% gap</p></div>`,
+    `<div class="card-surface rounded-xl p-5"><p class="text-xs text-slate-400 mb-1">New-Hire Ramp Drag</p><p class="text-xl font-bold tabnum text-yellow-400">${fmtMoney(totalRampDrag)}</p><p class="text-[10px] text-slate-500 mt-1 tabnum">${hires} hires × ${fmtMoney(quota * 0.5)} lost/yr</p></div>`,
+    `<div class="card-surface rounded-xl p-5"><p class="text-xs text-slate-400 mb-1">Projected PoV Recovery</p><p class="text-xl font-bold tabnum text-emerald-400">${fmtMoney(recoveredRevenue)}</p><p class="text-[10px] text-slate-500 mt-1 tabnum">${lift}% lift + ${rampRed}% ramp savings</p></div>`,
+  ].join('');
+
+  // Chart — DUAL Y-AXES
+  const sqARR = currentRevenue / 4;
+  const zimeARR = (currentRevenue + leakage * (lift / 100)) / 4;
+  const sqRampEff = totalCapacity > 0 ? Math.max(0, 100 - (totalRampDrag / totalCapacity * 100)) : 100;
+  const zimeRampEff = totalCapacity > 0 ? Math.max(0, 100 - ((totalRampDrag - rampSavings) / totalCapacity * 100)) : 100;
+
+  if (simChart) simChart.destroy();
+  const ctx = document.getElementById('sim-chart');
+  if (!ctx) return;
+
+  simChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Status Quo (Static Playbooks)', 'Zime Behavior Graph (Verified)'],
+      datasets: [
+        {
+          label: 'Quarterly Closed ARR ($)',
+          data: [sqARR, zimeARR],
+          backgroundColor: ['rgba(100,116,139,0.5)', 'rgba(249,115,22,0.7)'],
+          borderColor: ['rgba(148,163,184,0.8)', 'rgba(249,115,22,1)'],
+          borderWidth: 1,
+          yAxisID: 'y',
+        },
+        {
+          label: 'Ramp Efficiency (%)',
+          data: [sqRampEff, zimeRampEff],
+          backgroundColor: ['rgba(71,85,105,0.5)', 'rgba(16,185,129,0.7)'],
+          borderColor: ['rgba(100,116,139,0.8)', 'rgba(16,185,129,1)'],
+          borderWidth: 1,
+          yAxisID: 'y1',
+        },
+      ]
+    },
+    options: {
+      responsive: true,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { labels: { color: '#94a3b8', font: { family: 'Inter', size: 12 } } },
+        tooltip: {
+          callbacks: {
+            label: function (ctx) {
+              const v = ctx.parsed.y;
+              return ctx.datasetIndex === 0
+                ? ctx.dataset.label + ': ' + fmtMoney(v)
+                : ctx.dataset.label + ': ' + v.toFixed(1) + '%';
+            }
+          }
+        }
+      },
+      scales: {
+        x: { ticks: { color: '#94a3b8', font: { family: 'Inter' } }, grid: { color: 'rgba(255,255,255,0.04)' } },
+        y: {
+          type: 'linear', position: 'left',
+          title: { display: true, text: 'Quarterly Closed ARR ($)', color: '#64748b', font: { family: 'Inter', size: 11 } },
+          ticks: { color: '#94a3b8', font: { family: 'JetBrains Mono', size: 11 }, callback: v => fmtMoney(v) },
+          grid: { color: 'rgba(255,255,255,0.04)' },
+        },
+        y1: {
+          type: 'linear', position: 'right',
+          min: 0, max: 100,
+          title: { display: true, text: 'Ramp Efficiency (%)', color: '#64748b', font: { family: 'Inter', size: 11 } },
+          ticks: { color: '#94a3b8', font: { family: 'JetBrains Mono', size: 11 }, callback: v => v + '%' },
+          grid: { drawOnChartArea: false },
+        }
+      }
+    }
+  });
+
+  saveState();
+}
+
+/* ═══════════════════════════════════════════════════════
+   VIEW 3: AUDIT TABLE
+   ═══════════════════════════════════════════════════════ */
+
+function renderAudit() {
+  if (!STATE.data) return;
+  const s = STATE.data.funnel_stats;
+  document.getElementById('audit-stats').innerHTML =
+    `<span class="tabnum">${escapeHTML(fmtNum(s.unique_companies))}</span> companies evaluated · ` +
+    `<span class="text-emerald-400 tabnum">${escapeHTML(fmtNum(s.qualified_b2b_icp))}</span> qualified · ` +
+    `<span class="text-red-400 tabnum">${escapeHTML(fmtNum(s.disqualified_noise))}</span> rejected`;
+  const q = (document.getElementById('audit-search')?.value || '').toLowerCase();
+  let rows = STATE.data.rejected_audit_log || [];
+  if (q) rows = rows.filter(r => (r.company + ' ' + r.reason).toLowerCase().includes(q));
+  document.getElementById('audit-body').innerHTML = rows.map((r, i) =>
+    `<tr class="${i % 2 ? 'bg-slate-800/30' : ''}"><td class="px-4 py-2.5 tabnum text-slate-500 text-xs">${i + 1}</td><td class="px-4 py-2.5 font-medium text-sm">${escapeHTML(r.company)}</td><td class="px-4 py-2.5 text-sm text-slate-400">${escapeHTML(r.reason)}</td></tr>`
+  ).join('');
+}
+</script>
+</body>
+</html>
