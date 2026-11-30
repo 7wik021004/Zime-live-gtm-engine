@@ -390,5 +390,109 @@
     "thesis": "",
     "_cached_at": "2026-11-29T21:42:24.406792+00:00",
     "_prompt_version": "v3.1"
+  },
+  "okx": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375075+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "intelliprogroup": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 3 B2B/SaaS markers",
+    "thesis": "Intelliprogroup is investing in specialized GTM talent, executing an b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-11-30T12:00:00.375101+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "angeheuert": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 3 B2B/SaaS markers",
+    "thesis": "ANGEHEUERT is investing in specialized GTM talent, executing an b2b/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-11-30T12:00:00.375104+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "peec ai": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 1: B2B SaaS",
+    "reason": "Verified 7 B2B/SaaS markers",
+    "thesis": "Peec AI is expanding its sales team across multiple territories, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-11-30T12:00:00.375106+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "spctr.": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375113+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "condukt": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 2 B2B/SaaS markers",
+    "thesis": "Condukt is expanding its sales team across multiple territories, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-11-30T12:00:00.375116+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "trison": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375118+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "cognite": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 1: B2B SaaS",
+    "reason": "Verified 5 B2B/SaaS markers",
+    "thesis": "Cognite is investing in specialized GTM talent, running Value Selling methodology, executing an enterprise/saas motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-11-30T12:00:00.375122+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "cardok": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Non-SaaS / agency / B2C pattern",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375125+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "peripass": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 1: B2B SaaS",
+    "reason": "Verified 5 B2B/SaaS markers",
+    "thesis": "Peripass is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-11-30T12:00:00.375127+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "kong": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 1: B2B SaaS",
+    "reason": "Verified 4 B2B/SaaS markers",
+    "thesis": "Kong is expanding its sales team across multiple territories, running MEDDIC/Challenger methodology, executing an enterprise/outbound motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-11-30T12:00:00.375129+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "chainels": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Non-SaaS / agency / B2C pattern",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375131+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "av werving & selectie": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-11-30T12:00:00.375133+00:00",
+    "_prompt_version": "v3.1"
   }
 }
