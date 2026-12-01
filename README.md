@@ -109,8 +109,8 @@ flowchart LR
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-org/zime-live-gtm-engine.git
-cd zime-live-gtm-engine
+git clone https://github.com/7wik021004/Zime-live-gtm-engine.git
+cd Zime-live-gtm-engine
 
 # 2. Install dependencies
 pip install requests beautifulsoup4
@@ -134,7 +134,7 @@ open index.html
 
 1. **Push** your code to the `main` branch
 2. Go to **Settings → Pages → Source:** Deploy from branch → **Branch:** `main`, **Folder:** `/ (root)`
-3. Your dashboard is now live at `https://<your-org>.github.io/zime-live-gtm-engine/`
+3. Your dashboard is now live at `https://7wik021004.github.io/Zime-live-gtm-engine/`
 
 > Dashboard auto-updates daily via GitHub Actions (`daily_signal_sync.yml`)
 
