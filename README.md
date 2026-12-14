@@ -10,13 +10,14 @@
 > **Production agentic pipeline that converts live public GTM hiring signals into verified B2B SaaS SQLs with Gemini-powered ICP qualification.**
 
 **Author:** Satwik Singh
+
 **Live Dashboard & CRO Simulator:**https://7wik021004.github.io/Zime-live-gtm-engine/
 
 ---
 
 ## 📋 For Sanchit & Shekhar — Strategic Thesis
 
-**To:** Sanchit Garg *(Founder & CEO)* · Shekhar Gupta *(Chief Growth Officer)*
+**To:** Sanchit Garg *(Founder & CEO)* , Shekhar Gupta *(Chief Growth Officer)*
 
 ### The Problem
 
