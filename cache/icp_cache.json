@@ -391,12 +391,20 @@
     "_cached_at": "2026-11-29T21:42:24.406792+00:00",
     "_prompt_version": "v3.1"
   },
+  "z1 tech": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-12-19T08:17:02.277104+00:00",
+    "_prompt_version": "v3.1"
+  },
   "salsify": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "Salsify is investing in specialized GTM talent, running MEDDIC methodology, executing an enterprise/saas motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924664+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277128+00:00",
     "_prompt_version": "v3.1"
   },
   "nvidia": {
@@ -404,15 +412,15 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "NVIDIA is investing in specialized GTM talent \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924691+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277131+00:00",
     "_prompt_version": "v3.1"
   },
   "clickhouse": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 1: B2B SaaS",
     "reason": "Verified 5 B2B/SaaS markers",
-    "thesis": "ClickHouse is expanding its sales team across multiple territories, executing an enterprise motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924693+00:00",
+    "thesis": "ClickHouse is aggressively scaling its GTM org with 4 open roles, executing an enterprise motion \u2014 where onboarding velocity and playbook adherence are critical to protect ramp ROI.",
+    "_cached_at": "2026-12-19T08:17:02.277134+00:00",
     "_prompt_version": "v3.1"
   },
   "thomson reuters": {
@@ -420,7 +428,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924695+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277136+00:00",
     "_prompt_version": "v3.1"
   },
   "crowdstrike": {
@@ -428,7 +436,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924697+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277138+00:00",
     "_prompt_version": "v3.1"
   },
   "everpure": {
@@ -436,7 +444,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 3 B2B/SaaS markers",
     "thesis": "Everpure is investing in specialized GTM talent, running Challenger methodology, executing an enterprise motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924699+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277140+00:00",
     "_prompt_version": "v3.1"
   },
   "darktrace": {
@@ -444,7 +452,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924700+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277143+00:00",
     "_prompt_version": "v3.1"
   },
   "valsoft corporation": {
@@ -452,7 +460,7 @@
     "icp_tier": "Tier 1: B2B SaaS",
     "reason": "Verified 4 B2B/SaaS markers",
     "thesis": "Valsoft Corporation is investing in specialized GTM talent, executing an b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924703+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277146+00:00",
     "_prompt_version": "v3.1"
   },
   "machinio": {
@@ -460,7 +468,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 3 B2B/SaaS markers",
     "thesis": "Machinio is investing in specialized GTM talent, executing an saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924705+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277148+00:00",
     "_prompt_version": "v3.1"
   },
   "zoom": {
@@ -468,7 +476,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924707+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277150+00:00",
     "_prompt_version": "v3.1"
   },
   "coupa": {
@@ -476,7 +484,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "Coupa is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924709+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277152+00:00",
     "_prompt_version": "v3.1"
   },
   "think ahead": {
@@ -484,7 +492,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924711+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277154+00:00",
     "_prompt_version": "v3.1"
   },
   "kyndryl": {
@@ -492,31 +500,23 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924713+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277155+00:00",
     "_prompt_version": "v3.1"
   },
-  "paxos": {
+  "bitgo": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 3 B2B/SaaS markers",
+    "thesis": "BitGo is investing in specialized GTM talent, executing an saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277157+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "okx": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924715+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "adobe": {
-    "is_b2b_icp": false,
-    "icp_tier": "Disqualified",
-    "reason": "Insufficient B2B software signals",
-    "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924716+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "m-files": {
-    "is_b2b_icp": false,
-    "icp_tier": "Disqualified",
-    "reason": "Insufficient B2B software signals",
-    "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924718+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277159+00:00",
     "_prompt_version": "v3.1"
   },
   "manifest cyber": {
@@ -524,7 +524,7 @@
     "icp_tier": "Tier 1: B2B SaaS",
     "reason": "Verified 4 B2B/SaaS markers",
     "thesis": "Manifest Cyber is investing in specialized GTM talent, executing an enterprise/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924720+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277161+00:00",
     "_prompt_version": "v3.1"
   },
   "conversica": {
@@ -532,7 +532,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "Conversica is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924721+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277162+00:00",
     "_prompt_version": "v3.1"
   },
   "help scout": {
@@ -540,7 +540,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "Help Scout is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924723+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277164+00:00",
     "_prompt_version": "v3.1"
   },
   "defense unicorns": {
@@ -548,7 +548,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924725+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277166+00:00",
     "_prompt_version": "v3.1"
   },
   "kayzen": {
@@ -556,7 +556,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924727+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277168+00:00",
     "_prompt_version": "v3.1"
   },
   "headway.co": {
@@ -564,7 +564,7 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
     "thesis": "Headway.co is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924728+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277170+00:00",
     "_prompt_version": "v3.1"
   },
   "crescent": {
@@ -572,7 +572,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924730+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277171+00:00",
     "_prompt_version": "v3.1"
   },
   "allica bank": {
@@ -580,7 +580,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924731+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277173+00:00",
     "_prompt_version": "v3.1"
   },
   "pine services group": {
@@ -588,7 +588,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924733+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277175+00:00",
     "_prompt_version": "v3.1"
   },
   "extrahop": {
@@ -596,183 +596,199 @@
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 3 B2B/SaaS markers",
     "thesis": "ExtraHop is investing in specialized GTM talent, executing an enterprise motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924735+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277177+00:00",
     "_prompt_version": "v3.1"
   },
-  "firework": {
+  "newrelic": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 3 B2B/SaaS markers",
-    "thesis": "Firework is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924737+00:00",
+    "thesis": "Newrelic is investing in specialized GTM talent, running MEDDPICC/Challenger methodology, executing an enterprise/outbound motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-12-19T08:17:02.277178+00:00",
     "_prompt_version": "v3.1"
   },
-  "idnow": {
+  "holidu": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-12-19T08:17:02.277180+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "adjoe": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-12-19T08:17:02.277182+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "cesiumastro": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-12-19T08:17:02.277184+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "eye security": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
-    "thesis": "Idnow is investing in specialized GTM talent, executing an b2b/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924738+00:00",
+    "thesis": "Eye Security is expanding its sales team across multiple territories, running MEDDPICC methodology, executing an enterprise/b2b motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-12-19T08:17:02.277186+00:00",
     "_prompt_version": "v3.1"
   },
-  "vercel": {
+  "n2jsoft": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 2 B2B/SaaS markers",
+    "thesis": "N2JSoft is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277187+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "carwow": {
+    "is_b2b_icp": false,
+    "icp_tier": "Disqualified",
+    "reason": "Insufficient B2B software signals",
+    "thesis": "",
+    "_cached_at": "2026-12-19T08:17:02.277189+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "tailscale": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 2 B2B/SaaS markers",
+    "thesis": "Tailscale is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277191+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "everfield": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 1: B2B SaaS",
     "reason": "Verified 4 B2B/SaaS markers",
-    "thesis": "Vercel is investing in specialized GTM talent, running MEDDPICC methodology, executing an enterprise/outbound motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924740+00:00",
+    "thesis": "Everfield is expanding its sales team across multiple territories, running MEDDPICC/MEDDIC methodology, executing an outbound/b2b motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-12-19T08:17:02.277193+00:00",
     "_prompt_version": "v3.1"
   },
-  "livekit": {
-    "is_b2b_icp": true,
-    "icp_tier": "Tier 1: B2B SaaS",
-    "reason": "Verified 4 B2B/SaaS markers",
-    "thesis": "Livekit is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924741+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "netgear": {
+  "economicmodeling": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 3 B2B/SaaS markers",
-    "thesis": "NETGEAR is investing in specialized GTM talent, running Challenger methodology, executing an enterprise motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924743+00:00",
+    "thesis": "Economicmodeling is investing in specialized GTM talent \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277195+00:00",
     "_prompt_version": "v3.1"
   },
-  "peec ai": {
-    "is_b2b_icp": true,
-    "icp_tier": "Tier 1: B2B SaaS",
-    "reason": "Verified 5 B2B/SaaS markers",
-    "thesis": "Peec AI is investing in specialized GTM talent, running MEDDPICC/SANDLER methodology, executing an enterprise/b2b motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924744+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "kuro technology": {
+  "twilio": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924746+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277196+00:00",
     "_prompt_version": "v3.1"
   },
-  "bdf experts": {
+  "parsebiosciences": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924747+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277201+00:00",
     "_prompt_version": "v3.1"
   },
-  "email scales agency": {
+  "dandy": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924749+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277203+00:00",
     "_prompt_version": "v3.1"
   },
-  "celonis": {
+  "fullstory": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
-    "thesis": "Celonis is aggressively scaling its GTM org with 3 open roles, executing an enterprise/saas motion \u2014 where onboarding velocity and playbook adherence are critical to protect ramp ROI.",
-    "_cached_at": "2026-12-18T08:36:07.924751+00:00",
+    "thesis": "Fullstory is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277205+00:00",
     "_prompt_version": "v3.1"
   },
-  "writer": {
-    "is_b2b_icp": true,
-    "icp_tier": "Tier 2: Growth Tech",
-    "reason": "Verified 3 B2B/SaaS markers",
-    "thesis": "Writer is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924753+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "9fin": {
-    "is_b2b_icp": true,
-    "icp_tier": "Tier 2: Growth Tech",
-    "reason": "Verified 2 B2B/SaaS markers",
-    "thesis": "9Fin is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924759+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "fundingcircle": {
+  "intescia group": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924761+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277207+00:00",
     "_prompt_version": "v3.1"
   },
-  "commercetools": {
+  "voize": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 2: Growth Tech",
     "reason": "Verified 2 B2B/SaaS markers",
-    "thesis": "Commercetools is investing in specialized GTM talent, running MEDDPICC methodology, executing an enterprise/multi-product motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-    "_cached_at": "2026-12-18T08:36:07.924762+00:00",
+    "thesis": "Voize is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277209+00:00",
     "_prompt_version": "v3.1"
   },
-  "anthropic": {
+  "anybotics": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924764+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277210+00:00",
     "_prompt_version": "v3.1"
   },
-  "oliver": {
+  "mistral.ai": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924765+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277212+00:00",
     "_prompt_version": "v3.1"
   },
-  "theknotworldwide": {
-    "is_b2b_icp": false,
-    "icp_tier": "Disqualified",
-    "reason": "Insufficient B2B software signals",
-    "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924767+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "gympass": {
+  "veeamsoftware": {
     "is_b2b_icp": true,
     "icp_tier": "Tier 1: B2B SaaS",
     "reason": "Verified 4 B2B/SaaS markers",
-    "thesis": "Gympass is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-    "_cached_at": "2026-12-18T08:36:07.924768+00:00",
+    "thesis": "Veeamsoftware is investing in specialized GTM talent, executing an saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277214+00:00",
     "_prompt_version": "v3.1"
   },
-  "galenic cosmetics laboratory": {
+  "camunda": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 2 B2B/SaaS markers",
+    "thesis": "Camunda is expanding its sales team across multiple territories, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277216+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "elastic": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 3 B2B/SaaS markers",
+    "thesis": "Elastic is investing in specialized GTM talent, running MEDDPICC methodology, executing an enterprise/saas motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+    "_cached_at": "2026-12-19T08:17:02.277218+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "databricks": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924770+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277219+00:00",
     "_prompt_version": "v3.1"
   },
-  "pixalione": {
+  "perk": {
+    "is_b2b_icp": true,
+    "icp_tier": "Tier 2: Growth Tech",
+    "reason": "Verified 2 B2B/SaaS markers",
+    "thesis": "Perk is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+    "_cached_at": "2026-12-19T08:17:02.277221+00:00",
+    "_prompt_version": "v3.1"
+  },
+  "nomios": {
     "is_b2b_icp": false,
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924771+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "jua": {
-    "is_b2b_icp": false,
-    "icp_tier": "Disqualified",
-    "reason": "Insufficient B2B software signals",
-    "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924773+00:00",
-    "_prompt_version": "v3.1"
-  },
-  "benchling": {
-    "is_b2b_icp": false,
-    "icp_tier": "Disqualified",
-    "reason": "Insufficient B2B software signals",
-    "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924774+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277223+00:00",
     "_prompt_version": "v3.1"
   },
   "kaida": {
@@ -780,7 +796,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924775+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277224+00:00",
     "_prompt_version": "v3.1"
   },
   "sphinx defense builds software to solve complex national sec": {
@@ -788,7 +804,7 @@
     "icp_tier": "Disqualified",
     "reason": "Insufficient B2B software signals",
     "thesis": "",
-    "_cached_at": "2026-12-18T08:36:07.924777+00:00",
+    "_cached_at": "2026-12-19T08:17:02.277226+00:00",
     "_prompt_version": "v3.1"
   }
 }
