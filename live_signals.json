@@ -1,89 +1,64 @@
 {
-  "generated_at_utc": "2026-12-20T08:31:44.970909+00:00",
+  "generated_at_utc": "2026-12-21T09:21:30.289508+00:00",
   "funnel_stats": {
-    "raw_postings": 69,
+    "raw_postings": 72,
     "unique_companies": 52,
-    "qualified_b2b_icp": 24,
-    "disqualified_noise": 28
+    "qualified_b2b_icp": 29,
+    "disqualified_noise": 23
   },
   "accounts": [
     {
-      "company": "Nexgencloud",
-      "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "Nexgencloud is expanding its sales team across multiple territories, running MEDDPICC methodology, executing an enterprise/strategic accounts motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-      "execution_gap_score": 87,
-      "total_open_gtm_roles": 2,
+      "company": "N8N",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "N8N is aggressively scaling its GTM org with 4 open roles, running MEDDPICC methodology, executing an enterprise/outbound motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+      "execution_gap_score": 85,
+      "total_open_gtm_roles": 4,
       "primary_roles": [
-        "Senior Business Development Manager - FSI",
-        "Head of Sales - AI Natives"
+        "Enterprise Account Executive, Major Accounts (DACH - Remote Europe)",
+        "Mid-Market Account Executive DACH",
+        "Mid-Market Account Executive North",
+        "Enterprise Account Executive, Major Accounts (UK & I)"
       ],
       "methodology_signals": [
         "MEDDPICC"
       ],
       "motion_signals": [
         "Enterprise",
-        "Strategic Accounts",
-        "B2B"
-      ],
-      "sources": [
-        "Arbeitnow"
-      ],
-      "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/nexgencloud/senior-business-development-manager-fsi-london-365985",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Nexgencloud%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Saw Nexgencloud hiring for 2 GTM roles (including Senior Business Development Manager - FSI) with MEDDPICC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 55
-    },
-    {
-      "company": "Clickup",
-      "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "Clickup is investing in specialized GTM talent, running MEDDPICC/MEDDIC methodology, executing an enterprise/outbound motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-      "execution_gap_score": 86,
-      "total_open_gtm_roles": 1,
-      "primary_roles": [
-        "Enterprise Account Executive - DACH"
-      ],
-      "methodology_signals": [
-        "MEDDPICC",
-        "MEDDIC"
-      ],
-      "motion_signals": [
-        "Enterprise",
         "OUTBOUND",
+        "Land And Expand",
+        "B2B",
         "SAAS"
       ],
       "sources": [
         "Arbeitnow"
       ],
-      "evidence_url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Clickup%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Saw Clickup hiring for your open Enterprise Account Executive - DACH role with MEDDPICC/MEDDIC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 53
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/n8n/enterprise-account-executive-major-accounts-dach-remote-europe-germany-137684",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22N8N%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Saw N8N hiring for 4 GTM roles (including Enterprise Account Executive, Major Accounts (DACH - Remote Europe)) with MEDDPICC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 58
     },
     {
-      "company": "ClickHouse",
+      "company": "Manifest Cyber",
       "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "ClickHouse is aggressively scaling its GTM org with 5 open roles, executing an enterprise motion \u2014 where onboarding velocity and playbook adherence are critical to protect ramp ROI.",
-      "execution_gap_score": 80,
-      "total_open_gtm_roles": 5,
+      "icp_thesis": "Manifest Cyber is expanding its sales team across multiple territories, executing an enterprise/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 81,
+      "total_open_gtm_roles": 2,
       "primary_roles": [
-        "Enterprise Account Executive - United Kingdom",
-        "Strategic Account Executive - United Kingdom",
-        "Enterprise Account Executive - Netherlands",
-        "Enterprise Account Executive - Israel",
-        "Commercial Account Executive (Korea)"
+        "Enterprise Business Development Representative",
+        "Business Development Manager"
       ],
       "methodology_signals": [],
       "motion_signals": [
-        "Enterprise"
+        "Enterprise",
+        "B2B"
       ],
       "sources": [
-        "Arbeitnow",
-        "RemoteOK"
+        "Jobicy"
       ],
-      "evidence_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22ClickHouse%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed ClickHouse scaling with 5 GTM roles (including Enterprise Account Executive - United Kingdom). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 56
+      "evidence_url": "https://jobicy.com/jobs/170059-enterprise-business-development-representative-3",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Manifest+Cyber%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Manifest Cyber scaling with 2 GTM roles (including Enterprise Business Development Representative). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 55
     },
     {
       "company": "Saviynt",
@@ -109,76 +84,73 @@
       "outreach_word_count": 56
     },
     {
-      "company": "Manifest Cyber",
+      "company": "ClickHouse",
       "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "Manifest Cyber is investing in specialized GTM talent, executing an enterprise/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 75,
-      "total_open_gtm_roles": 1,
+      "icp_thesis": "ClickHouse is aggressively scaling its GTM org with 3 open roles, executing an enterprise motion \u2014 where onboarding velocity and playbook adherence are critical to protect ramp ROI.",
+      "execution_gap_score": 78,
+      "total_open_gtm_roles": 3,
       "primary_roles": [
-        "Business Development Manager"
+        "Enterprise Account Executive - United Kingdom",
+        "Strategic Account Executive - United Kingdom",
+        "Enterprise Account Executive - Netherlands"
       ],
       "methodology_signals": [],
       "motion_signals": [
-        "Enterprise",
-        "B2B"
+        "Enterprise"
       ],
       "sources": [
-        "Jobicy"
+        "RemoteOK"
       ],
-      "evidence_url": "https://jobicy.com/jobs/169679-business-development-manager-7",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Manifest+Cyber%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Manifest Cyber scaling with your open Business Development Manager role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 53
+      "evidence_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22ClickHouse%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed ClickHouse scaling with 3 GTM roles (including Enterprise Account Executive - United Kingdom). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 56
     },
     {
-      "company": "Kernel",
+      "company": "CrowdStrike",
       "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "Kernel is expanding its sales team across multiple territories, running MEDDPICC methodology, executing an enterprise/strategic accounts motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
-      "execution_gap_score": 73,
+      "icp_thesis": "CrowdStrike is expanding its sales team across multiple territories, executing an enterprise/multi-product motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 75,
       "total_open_gtm_roles": 2,
       "primary_roles": [
-        "Enterprise Account Executive",
-        "Mid-Market Account Executive"
-      ],
-      "methodology_signals": [
-        "MEDDPICC"
-      ],
-      "motion_signals": [
-        "Enterprise",
-        "Strategic Accounts"
-      ],
-      "sources": [
-        "Arbeitnow"
-      ],
-      "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/kernel/enterprise-account-executive-london-389687",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Kernel%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Saw Kernel hiring for 2 GTM roles (including Enterprise Account Executive) with MEDDPICC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 52
-    },
-    {
-      "company": "Monday.com",
-      "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "Monday.com is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 72,
-      "total_open_gtm_roles": 2,
-      "primary_roles": [
-        "Account Manager, Mid-Market",
-        "Enterprise Account Executive - BeNeLux"
+        "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+        "Sr. Corporate Account Executive (Remote, NZD)"
       ],
       "methodology_signals": [],
       "motion_signals": [
         "Enterprise",
-        "OUTBOUND",
         "Multi-Product",
-        "B2B",
+        "Strategic Accounts",
         "SAAS"
       ],
       "sources": [
-        "Arbeitnow"
+        "RemoteOK"
       ],
-      "evidence_url": "https://www.arbeitnow.com/jobs/companies/mondaycom/account-manager-mid-market-munich-468657",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Monday.com%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Monday.com scaling with 2 GTM roles (including Account Manager, Mid-Market). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "evidence_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22CrowdStrike%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed CrowdStrike scaling with 2 GTM roles (including Regional Sales Manager - Public Sector, QLD (Remote, AUS)). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 59
+    },
+    {
+      "company": "SailPoint",
+      "icp_tier": "Tier 1: B2B SaaS",
+      "icp_thesis": "SailPoint is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 75,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "RVP of Enterprise Sales"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "Enterprise",
+        "SAAS"
+      ],
+      "sources": [
+        "RemoteOK"
+      ],
+      "evidence_url": "https://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22SailPoint%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed SailPoint scaling with your open RVP of Enterprise Sales role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
       "outreach_word_count": 53
     },
     {
@@ -229,6 +201,54 @@
       "outreach_word_count": 56
     },
     {
+      "company": "Insider One",
+      "icp_tier": "Tier 1: B2B SaaS",
+      "icp_thesis": "Insider One is investing in specialized GTM talent, executing an outbound/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 71,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Enterprise Account Executive - DACH"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "OUTBOUND",
+        "B2B",
+        "SAAS"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/insider-one/enterprise-account-executive-dach-berlin-germany-216591",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Insider+One%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Insider One scaling with your open Enterprise Account Executive - DACH role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 55
+    },
+    {
+      "company": "Makersite",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Makersite is expanding its sales team across multiple territories, running MEDDPICC methodology, executing an enterprise/saas motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+      "execution_gap_score": 71,
+      "total_open_gtm_roles": 2,
+      "primary_roles": [
+        "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+        "Enterprise Account Executive - UKI/Nordics (m/f/x)"
+      ],
+      "methodology_signals": [
+        "MEDDPICC"
+      ],
+      "motion_signals": [
+        "Enterprise",
+        "SAAS"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Makersite%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Saw Makersite hiring for 2 GTM roles (including Enterprise Account Executive - FR/BNL/SE (m/f/x)) with MEDDPICC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 55
+    },
+    {
       "company": "Salsify",
       "icp_tier": "Tier 2: Growth Tech",
       "icp_thesis": "Salsify is investing in specialized GTM talent, running MEDDIC methodology, executing an enterprise/saas motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
@@ -251,6 +271,53 @@
       "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Salsify%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
       "outreach_draft": "Saw Salsify hiring for your open Strategic Account Executive (Hunter) role with MEDDIC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
       "outreach_word_count": 52
+    },
+    {
+      "company": "Kertos",
+      "icp_tier": "Tier 1: B2B SaaS",
+      "icp_thesis": "Kertos is investing in specialized GTM talent, executing an enterprise/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 69,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Business Development Representative - German Speaking (all genders)"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "Enterprise",
+        "B2B",
+        "SAAS"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/kertos/business-development-representative-german-speaking-all-genders-munich-169422",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Kertos%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Kertos scaling with your open Business Development Representative - German Speaking (all genders) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 57
+    },
+    {
+      "company": "Zimperium",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Zimperium is investing in specialized GTM talent, running MEDDIC methodology, executing an enterprise motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+      "execution_gap_score": 68,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Sales Director / Enterprise Sales Account Executive - DACH"
+      ],
+      "methodology_signals": [
+        "MEDDPICC",
+        "MEDDIC"
+      ],
+      "motion_signals": [
+        "Enterprise"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/zimperium/remote-sales-director-enterprise-sales-account-executive-dach-358606",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Zimperium%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Saw Zimperium hiring for your open Sales Director / Enterprise Sales Account Executive - DACH role with MEDDPICC/MEDDIC in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 57
     },
     {
       "company": "Conversica",
@@ -299,50 +366,50 @@
       "outreach_word_count": 53
     },
     {
-      "company": "Wordsmith",
+      "company": "Monday.com",
       "icp_tier": "Tier 1: B2B SaaS",
-      "icp_thesis": "Wordsmith is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 67,
+      "icp_thesis": "Monday.com is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 66,
       "total_open_gtm_roles": 1,
       "primary_roles": [
-        "Sales Manager - Enterprise"
-      ],
-      "methodology_signals": [],
-      "motion_signals": [
-        "Enterprise",
-        "SAAS"
-      ],
-      "sources": [
-        "Arbeitnow"
-      ],
-      "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/wordsmith/sales-manager-enterprise-london-495145",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Wordsmith%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Wordsmith scaling with your open Sales Manager - Enterprise role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 53
-    },
-    {
-      "company": "Camunda",
-      "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "Camunda is expanding its sales team across multiple territories, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 67,
-      "total_open_gtm_roles": 2,
-      "primary_roles": [
-        "Enterprise Account Executive III - Netherlands",
-        "Technical Account Manager - Benelux"
+        "Enterprise Account Executive - BeNeLux"
       ],
       "methodology_signals": [],
       "motion_signals": [
         "Enterprise",
         "OUTBOUND",
+        "Multi-Product",
         "SAAS"
       ],
       "sources": [
         "Arbeitnow"
       ],
-      "evidence_url": "https://www.arbeitnow.nl/jobs/companies/camunda/enterprise-account-executive-iii-netherlands-443974",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Camunda%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Camunda scaling with 2 GTM roles (including Enterprise Account Executive III - Netherlands). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 56
+      "evidence_url": "https://www.arbeitnow.nl/jobs/companies/mondaycom/enterprise-account-executive-benelux-amsterdam-494564",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Monday.com%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Monday.com scaling with your open Enterprise Account Executive - BeNeLux role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 54
+    },
+    {
+      "company": "Cobalt",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Cobalt is investing in specialized GTM talent, executing an b2b/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 65,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Channel Account Manager"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "B2B",
+        "SAAS"
+      ],
+      "sources": [
+        "Jobicy"
+      ],
+      "evidence_url": "https://jobicy.com/jobs/163585-channel-account-manager-5",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Cobalt%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Cobalt scaling with your open Channel Account Manager role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 52
     },
     {
       "company": "Palmstreet",
@@ -367,27 +434,27 @@
       "outreach_word_count": 55
     },
     {
-      "company": "Everpure",
+      "company": "Pennylane",
       "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "Everpure is investing in specialized GTM talent, running Challenger methodology, executing an enterprise motion \u2014 where methodology adoption breaks between enablement content and live buyer conversations.",
+      "icp_thesis": "Pennylane is expanding its sales team across multiple territories, executing an outbound/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
       "execution_gap_score": 63,
-      "total_open_gtm_roles": 1,
+      "total_open_gtm_roles": 2,
       "primary_roles": [
-        "Account Executive,  Executive (San Diego)"
+        "Junior Sales Manager (m/w/d) \u2013 100 % Inbound, SaaS | Berlin (Hybrid)",
+        "Junior SDR \u2013 Sales Development Representative (m/w/d) \u2013 SME / KMU | Berlin (Hybrid)"
       ],
-      "methodology_signals": [
-        "Challenger"
-      ],
+      "methodology_signals": [],
       "motion_signals": [
-        "Enterprise"
+        "OUTBOUND",
+        "SAAS"
       ],
       "sources": [
-        "RemoteOK"
+        "Arbeitnow"
       ],
-      "evidence_url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Everpure%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Saw Everpure hiring for your open Account Executive,  Executive (San Diego) role with Challenger in the spec. Strategy usually breaks between enablement decks and live buyer calls. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 53
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/pennylane/junior-sales-manager-100-inbound-saas-berlin-hybrid-69147",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Pennylane%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Pennylane scaling with 2 GTM roles (including Junior Sales Manager (m/w/d) \u2013 100 % Inbound, SaaS | Berlin (Hybrid)). Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 62
     },
     {
       "company": "Aviary Health",
@@ -409,29 +476,6 @@
       "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Aviary+Health%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
       "outreach_draft": "Noticed Aviary Health scaling with your open Business Development Representative (BDR) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
       "outreach_word_count": 54
-    },
-    {
-      "company": "Upvest",
-      "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "Upvest is investing in specialized GTM talent, executing an enterprise/b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 61,
-      "total_open_gtm_roles": 1,
-      "primary_roles": [
-        "Lead/ Head of Sales Europe (f/m/d)"
-      ],
-      "methodology_signals": [],
-      "motion_signals": [
-        "Enterprise",
-        "B2B",
-        "SAAS"
-      ],
-      "sources": [
-        "Arbeitnow"
-      ],
-      "evidence_url": "https://www.arbeitnow.com/jobs/companies/upvest/lead-head-of-sales-europe-berlin-146132",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Upvest%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Upvest scaling with your open Lead/ Head of Sales Europe (f/m/d) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 55
     },
     {
       "company": "BitGo",
@@ -478,28 +522,6 @@
       "outreach_word_count": 54
     },
     {
-      "company": "Headway.co",
-      "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "Headway.co is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
-      "execution_gap_score": 57,
-      "total_open_gtm_roles": 1,
-      "primary_roles": [
-        "Business Development Lead, Care Partnerships"
-      ],
-      "methodology_signals": [],
-      "motion_signals": [
-        "Enterprise",
-        "OUTBOUND"
-      ],
-      "sources": [
-        "Jobicy"
-      ],
-      "evidence_url": "https://jobicy.com/jobs/169421-business-development-lead-care-partnerships",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Headway.co%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed Headway.co scaling with your open Business Development Lead, Care Partnerships role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 54
-    },
-    {
       "company": "Red Hat",
       "icp_tier": "Tier 2: Growth Tech",
       "icp_thesis": "Red Hat is investing in specialized GTM talent, executing an enterprise motion \u2014 where live call execution consistency drives win-rate variance across the team.",
@@ -521,32 +543,79 @@
       "outreach_word_count": 53
     },
     {
-      "company": "NVIDIA",
+      "company": "Carta",
       "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "NVIDIA is investing in specialized GTM talent \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "icp_thesis": "Carta is investing in specialized GTM talent, executing an enterprise/outbound motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 56,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Strategic Account Executive - Private Markets, Europe"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "Enterprise",
+        "OUTBOUND",
+        "SAAS"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/carta/strategic-account-executive-private-markets-europe-london-331633",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Carta%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Carta scaling with your open Strategic Account Executive - Private Markets, Europe role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 56
+    },
+    {
+      "company": "Integral De",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Integral De is investing in specialized GTM talent, executing an saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 53,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Account Executive - KMU (all genders)"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "SAAS"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/integral-de/account-executive-kmu-all-genders-berlin-468651",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Integral+De%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Integral De scaling with your open Account Executive - KMU (all genders) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 56
+    },
+    {
+      "company": "Wgsn",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Wgsn is investing in specialized GTM talent, executing an enterprise/saas motion \u2014 where live call execution consistency drives win-rate variance across the team.",
       "execution_gap_score": 52,
       "total_open_gtm_roles": 1,
       "primary_roles": [
-        "Senior Business Development Manager - DSX"
+        "Enterprise Account Executive - API Solutions"
       ],
       "methodology_signals": [],
-      "motion_signals": [],
-      "sources": [
-        "RemoteOK"
+      "motion_signals": [
+        "Enterprise",
+        "SAAS"
       ],
-      "evidence_url": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22NVIDIA%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed NVIDIA scaling with your open Senior Business Development Manager - DSX role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.co.uk/jobs/companies/wgsn/enterprise-account-executive-api-solutions-london-uk-340031",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Wgsn%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Wgsn scaling with your open Enterprise Account Executive - API Solutions role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
       "outreach_word_count": 55
     },
     {
-      "company": "FINN",
+      "company": "Statista",
       "icp_tier": "Tier 2: Growth Tech",
-      "icp_thesis": "FINN is investing in specialized GTM talent, executing an b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "icp_thesis": "Statista is investing in specialized GTM talent, executing an b2b motion \u2014 where live call execution consistency drives win-rate variance across the team.",
       "execution_gap_score": 48,
       "total_open_gtm_roles": 1,
       "primary_roles": [
-        "(Senior) Business Development Manager (m/f/x)"
+        "(Junior) Sales Manager - France (m/f/d)"
       ],
       "methodology_signals": [],
       "motion_signals": [
@@ -555,19 +624,61 @@
       "sources": [
         "Arbeitnow"
       ],
-      "evidence_url": "https://www.arbeitnow.com/jobs/companies/finn/senior-business-development-manager-munich-8684",
-      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22FINN%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
-      "outreach_draft": "Noticed FINN scaling with your open (Senior) Business Development Manager (m/f/x) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
-      "outreach_word_count": 54
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/statista/junior-sales-manager-france-hamburg-380188",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Statista%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Statista scaling with your open (Junior) Sales Manager - France (m/f/d) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 55
+    },
+    {
+      "company": "Camunda",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Camunda is investing in specialized GTM talent, executing an enterprise motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 48,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Senior Technical Account Manager - France"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "Enterprise"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.fr/jobs/companies/camunda/senior-technical-account-manager-france-238267",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Camunda%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Camunda scaling with your open Senior Technical Account Manager - France role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 55
+    },
+    {
+      "company": "Grey",
+      "icp_tier": "Tier 2: Growth Tech",
+      "icp_thesis": "Grey is investing in specialized GTM talent, executing an enterprise motion \u2014 where live call execution consistency drives win-rate variance across the team.",
+      "execution_gap_score": 45,
+      "total_open_gtm_roles": 1,
+      "primary_roles": [
+        "Senior Account Manager (m/w/d)"
+      ],
+      "methodology_signals": [],
+      "motion_signals": [
+        "Enterprise"
+      ],
+      "sources": [
+        "Arbeitnow"
+      ],
+      "evidence_url": "https://www.arbeitnow.com/jobs/companies/grey/senior-account-manager-hamburg-3654",
+      "decision_maker_xray_url": "https://www.google.com/search?q=site%3Alinkedin.com+%22Grey%22+%28%22VP+of+Sales%22+OR+%22Chief+Revenue+Officer%22+OR+%22Head+of+RevOps%22%29",
+      "outreach_draft": "Noticed Grey scaling with your open Senior Account Manager (m/w/d) role. Most B2B teams lose 20-30% of winnable pipeline when live call execution drifts from top-rep habits. Zime AI turns your best reps' behaviors into live CRM/Slack guidance and verifies execution per call. Open to a 21-day Proof of Value with 5 reps?",
+      "outreach_word_count": 53
     }
   ],
   "rejected_audit_log": [
     {
-      "company": "Zoom",
+      "company": "NVIDIA",
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "CrowdStrike",
+      "company": "Zoom",
       "reason": "Insufficient B2B software signals"
     },
     {
@@ -575,7 +686,19 @@
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "Thomson Reuters",
+      "company": "OKX",
+      "reason": "Insufficient B2B software signals"
+    },
+    {
+      "company": "Guidewheel",
+      "reason": "Insufficient B2B software signals"
+    },
+    {
+      "company": "CompScience",
+      "reason": "Insufficient B2B software signals"
+    },
+    {
+      "company": "Nethermind",
       "reason": "Insufficient B2B software signals"
     },
     {
@@ -595,10 +718,6 @@
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "OKX",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
       "company": "Ajax Systems",
       "reason": "Insufficient B2B software signals"
     },
@@ -607,55 +726,23 @@
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "Kayzen",
+      "company": "Iwoca.co.uk",
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "Crescent",
+      "company": "Jobgether",
+      "reason": "Job aggregator / EOR platform (not a direct employer)"
+    },
+    {
+      "company": "Ultratendency",
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "Allica Bank",
+      "company": "Healthtech 1",
       "reason": "Insufficient B2B software signals"
     },
     {
-      "company": "Pine Services Group",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Virtual7",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Appsamurai",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Andercore",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Fundingcircle",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "9Fin",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Alan",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Veepee",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Sigmacomputing",
-      "reason": "Insufficient B2B software signals"
-    },
-    {
-      "company": "Airbnb",
+      "company": "Bigblue",
       "reason": "Insufficient B2B software signals"
     },
     {
@@ -664,6 +751,10 @@
     },
     {
       "company": "Mistral.ai",
+      "reason": "Insufficient B2B software signals"
+    },
+    {
+      "company": "Bloomreach",
       "reason": "Insufficient B2B software signals"
     },
     {
